@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "ae72688082bd6a77920abcddb46e77d2460291802fac99fd8e8ec146d46a4d06",
-      "source": {
-        "revision": "bf340223ee376c8680586f38b986a9505d3c5858",
-        "path": "README.md",
-        "sha256": "13c271737abc43bfe5071da69b526997185dfed8829db1e1a05643d35f6010fe",
-        "authors": [
-          "Robert P. P. McKone"
-        ],
-        "locator": "Robert P. P. McKone, OEIS A393518, revision twenty nine, lines two through six, initial data, name and meaning of level size.",
-        "prior_credit": "Robert P. P. McKone contributed the initial counts and extended the data in revision seventeen. He also provided lists of trees through nineteen vertices."
-      },
       "reading": {
         "en": {
           "statement": "For $n\\ge1$, let $a(n)$ count rooted trees on $n$ vertices up to isomorphism preserving the root. Count a tree only if all its nonempty levels at positive distances from the root have equal size. The size of level $i$ counts every vertex at distance $i$, including leaves.\n\nIn order from $n=1$ to $n=45$, the values of $a(n)$ are\n\n$1, 1, 2, 2, 4, 2, 9, 2, 15$  \n$14, 25, 2, 142, 2, 81, 388$  \n$621, 2, 1924, 2, 9827, 7005$  \n$1082, 2, 130832, 116410, 4199$  \n$138842, 1060297, 2, 6948453$  \n$2, 11681711, 2930199$  \n$65835, 174457247, 367905261$  \n$2, 262636, 63984770$  \n$6498849836, 2$  \n$32719442737, 2, 17664340990$",
@@ -35,7 +23,43 @@
           "title": "除根层外各层等大的有根树的初始计数",
           "value": "表中给出四十五种顶点数对应的树形总数，也包括只有一个顶点的情形。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The first index is one. The singleton tree counts once.",
+        "correspondence": {
+          "conclusion": "The list gives the count at every order from one through forty five.",
+          "correspondence": "A representative consists of a graph on a finite initial segment and a root. Its class is the entire set of pairs obtained by isomorphisms carrying its root to the new root. Equal classes count once. The ambient set is finite. Distance from the root selects each level and the size comparison ranges over all pairs of occupied positive levels. This includes leaves and ignores the root.",
+          "definitions": "Finite simple trees with a distinguished root, unordered children and vertex counts indexed by positive integers.",
+          "hypotheses": "Trees are finite simple undirected trees with no order on the children. Distance counts edges. Level zero consists of the root and is omitted from the comparison. With fewer than two occupied positive levels the condition holds automatically.",
+          "reviewer": "site-review-K-RFpcR_ieS61N2H9rIgggIPf3gjiitIP6WIzjqdeCc",
+          "scope": "The first index is one. The singleton tree counts once.",
+          "source_statement": "For $n\\ge1$, let $a(n)$ count rooted trees on $n$ vertices up to isomorphism preserving the root. Count a tree only if all its nonempty levels at positive distances from the root have equal size. The size of level $i$ counts every vertex at distance $i$, including leaves.\n\nIn order from $n=1$ to $n=45$, the values of $a(n)$ are\n\n$1, 1, 2, 2, 4, 2, 9, 2, 15$  \n$14, 25, 2, 142, 2, 81, 388$  \n$621, 2, 1924, 2, 9827, 7005$  \n$1082, 2, 130832, 116410, 4199$  \n$138842, 1060297, 2, 6948453$  \n$2, 11681711, 2930199$  \n$65835, 174457247, 367905261$  \n$2, 262636, 63984770$  \n$6498849836, 2$  \n$32719442737, 2, 17664340990$"
+        },
+        "dependencies": "Simple graphs, distances, isomorphisms, set cardinality, lists and natural numbers including primality.",
+        "domains": "Finite simple trees with a distinguished root, unordered children and vertex counts indexed by positive integers.",
+        "evidence": {
+          "audit_sha256": "41e1b66a9ec77e8b22ac098c90adbdcf7ca1e5c8a65587741dd0ba8e650e18ef",
+          "owner_pull_request": 1,
+          "proposal_sha256": "5600d04b9d0ebf64c88a4ee45934bd48ea4c71cd73c9e86e26964edf0f2a6901"
+        },
+        "nonvacuity": "For every positive order a path rooted at an endpoint satisfies the level test. Order three satisfies the prime condition.",
+        "preparer": "site-publication-bf340223ee376c8680586f38b986a9505d3c5858",
+        "reviewer": "site-review-K-RFpcR_ieS61N2H9rIgggIPf3gjiitIP6WIzjqdeCc",
+        "source_sha256": "13c271737abc43bfe5071da69b526997185dfed8829db1e1a05643d35f6010fe",
+        "target_digest": "ae72688082bd6a77920abcddb46e77d2460291802fac99fd8e8ec146d46a4d06"
+      },
+      "source": {
+        "authors": [
+          "Robert P. P. McKone"
+        ],
+        "locator": "Robert P. P. McKone, OEIS A393518, revision twenty nine, lines two through six, initial data, name and meaning of level size.",
+        "path": "README.md",
+        "prior_credit": "Robert P. P. McKone contributed the initial counts and extended the data in revision seventeen. He also provided lists of trees through nineteen vertices.",
+        "revision": "bf340223ee376c8680586f38b986a9505d3c5858",
+        "sha256": "13c271737abc43bfe5071da69b526997185dfed8829db1e1a05643d35f6010fe"
+      },
+      "state": "ready",
+      "target_digest": "ae72688082bd6a77920abcddb46e77d2460291802fac99fd8e8ec146d46a4d06"
     }
   }
 }
