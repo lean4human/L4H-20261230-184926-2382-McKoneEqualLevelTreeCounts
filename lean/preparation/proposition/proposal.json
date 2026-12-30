@@ -1,0 +1,135 @@
+{
+  "clauses": [
+    {
+      "excerpt": "n nodes",
+      "id": "order",
+      "lean_fragment": "SimpleGraph (Fin n)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "rooted trees",
+      "id": "tree",
+      "lean_fragment": "G.IsTree",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "unlabeled rooted trees",
+      "id": "root",
+      "lean_fragment": "∃ e : G ≃g x.1, e r = x.2",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "at a given distance from the root",
+      "id": "level",
+      "lean_fragment": "G.dist r v = i",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "excluding the root level",
+      "id": "positive",
+      "lean_fragment": "0 < i → 0 < j",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "level sizes",
+      "id": "occupied",
+      "lean_fragment": "(mcKoneLevel G r i).Nonempty → (mcKoneLevel G r j).Nonempty",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "level sizes are equal",
+      "id": "equal",
+      "lean_fragment": "(mcKoneLevel G r i).ncard = (mcKoneLevel G r j).ncard",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Number of unlabeled rooted trees",
+      "id": "classes",
+      "lean_fragment": "(mcKoneClasses n).ncard",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "1,1,2,2,4,2,9,2,15,14,25,2,142,2,81,388,621,2,1924,2,9827,7005,1082,",
+      "id": "first",
+      "lean_fragment": "1,1,2,2,4,2,9,2,15,14,25,2,142,2,81,388,621,2,1924,2,9827,7005,1082,",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "2,130832,116410,4199,138842,1060297,2,6948453,2,11681711,2930199,",
+      "id": "middle",
+      "lean_fragment": "2,130832,116410,4199,138842,1060297,2,6948453,2,11681711,2930199,",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "65835,174457247,367905261,2,262636,63984770,6498849836,2,32719442737,2,17664340990",
+      "id": "last",
+      "lean_fragment": "65835,174457247,367905261,2,262636,63984770,6498849836,2,32719442737,2,17664340990",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-bf340223ee376c8680586f38b986a9505d3c5858",
+  "reading": {
+    "en": {
+      "contribution": "The table specifies exact numbers of shapes at forty five sizes and includes the single vertex case.",
+      "credit": "Robert P. P. McKone contributed the initial counts and extended the data in revision seventeen. He also provided lists of trees through nineteen vertices.",
+      "motivation": "At five vertices the level condition allows four shapes. At six vertices it allows only two. How does the count vary at the next sizes?",
+      "statement": "For $n\\ge1$, let $a(n)$ count rooted trees on $n$ vertices up to isomorphism preserving the root. Count a tree only if all its nonempty levels at positive distances from the root have equal size. The size of level $i$ counts every vertex at distance $i$, including leaves.\n\nIn order from $n=1$ to $n=45$, the values of $a(n)$ are\n\n$1, 1, 2, 2, 4, 2, 9, 2, 15$  \n$14, 25, 2, 142, 2, 81, 388$  \n$621, 2, 1924, 2, 9827, 7005$  \n$1082, 2, 130832, 116410, 4199$  \n$138842, 1060297, 2, 6948453$  \n$2, 11681711, 2930199$  \n$65835, 174457247, 367905261$  \n$2, 262636, 63984770$  \n$6498849836, 2$  \n$32719442737, 2, 17664340990$",
+      "title": "Initial counts of rooted trees with equally large nonroot levels"
+    },
+    "zh": {
+      "contribution": "表中给出四十五种顶点数对应的树形总数，也包括只有一个顶点的情形。",
+      "credit": "Robert P. P. McKone 给出了初始计数，并在第十七版扩充了数表。他还列出了顶点数不超过十九的树。",
+      "motivation": "五个顶点时有四种符合条件的树形，六个顶点时却只有两种。再增加顶点，计数怎样变化？",
+      "statement": "对 $n\\ge1$，用 $a(n)$ 表示满足下列条件的有根树数目。树有 $n$ 个顶点，按保持根的同构计数。顶点到根的距离为 $i$ 时，它属于第 $i$ 层。所有非空的正距离层都必须有相同的顶点数，叶子也要计入。\n\n从 $n=1$ 到 $n=45$，$a(n)$ 的值依次为\n\n$1, 1, 2, 2, 4, 2, 9, 2, 15$  \n$14, 25, 2, 142, 2, 81, 388$  \n$621, 2, 1924, 2, 9827, 7005$  \n$1082, 2, 130832, 116410, 4199$  \n$138842, 1060297, 2, 6948453$  \n$2, 11681711, 2930199$  \n$65835, 174457247, 367905261$  \n$2, 262636, 63984770$  \n$6498849836, 2$  \n$32719442737, 2, 17664340990$",
+      "title": "除根层外各层等大的有根树的初始计数"
+    }
+  },
+  "repository": "lean4human/L4H-20261230-184926-2382-McKoneEqualLevelTreeCounts",
+  "review_scope": {
+    "boundary_cases": "The first index is one. The singleton tree counts once.",
+    "correspondence": {
+      "conclusion": "The list gives the count at every order from one through forty five.",
+      "correspondence": "A representative consists of a graph on a finite initial segment and a root. Its class is the entire set of pairs obtained by isomorphisms carrying its root to the new root. Equal classes count once. The ambient set is finite. Distance from the root selects each level and the size comparison ranges over all pairs of occupied positive levels. This includes leaves and ignores the root.",
+      "definitions": "Finite simple trees with a distinguished root, unordered children and vertex counts indexed by positive integers.",
+      "hypotheses": "Trees are finite simple undirected trees with no order on the children. Distance counts edges. Level zero consists of the root and is omitted from the comparison. With fewer than two occupied positive levels the condition holds automatically.",
+      "reviewer": "site-review-K-RFpcR_ieS61N2H9rIgggIPf3gjiitIP6WIzjqdeCc",
+      "scope": "The first index is one. The singleton tree counts once.",
+      "source_statement": "For $n\\ge1$, let $a(n)$ count rooted trees on $n$ vertices up to isomorphism preserving the root. Count a tree only if all its nonempty levels at positive distances from the root have equal size. The size of level $i$ counts every vertex at distance $i$, including leaves.\n\nIn order from $n=1$ to $n=45$, the values of $a(n)$ are\n\n$1, 1, 2, 2, 4, 2, 9, 2, 15$  \n$14, 25, 2, 142, 2, 81, 388$  \n$621, 2, 1924, 2, 9827, 7005$  \n$1082, 2, 130832, 116410, 4199$  \n$138842, 1060297, 2, 6948453$  \n$2, 11681711, 2930199$  \n$65835, 174457247, 367905261$  \n$2, 262636, 63984770$  \n$6498849836, 2$  \n$32719442737, 2, 17664340990$"
+    },
+    "dependencies": "Simple graphs, distances, isomorphisms, set cardinality, lists and natural numbers including primality.",
+    "domains": "Finite simple trees with a distinguished root, unordered children and vertex counts indexed by positive integers.",
+    "nonvacuity": "For every positive order a path rooted at an endpoint satisfies the level test. Order three satisfies the prime condition.",
+    "preparer": "site-publication-bf340223ee376c8680586f38b986a9505d3c5858",
+    "reviewer": "site-review-K-RFpcR_ieS61N2H9rIgggIPf3gjiitIP6WIzjqdeCc",
+    "source_sha256": "13c271737abc43bfe5071da69b526997185dfed8829db1e1a05643d35f6010fe",
+    "target_digest": "ae72688082bd6a77920abcddb46e77d2460291802fac99fd8e8ec146d46a4d06"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Robert P. P. McKone"
+    ],
+    "locator": "Robert P. P. McKone, OEIS A393518, revision twenty nine, lines two through six, initial data, name and meaning of level size.",
+    "path": "README.md",
+    "prior_credit": "Robert P. P. McKone contributed the initial counts and extended the data in revision seventeen. He also provided lists of trees through nineteen vertices.",
+    "revision": "bf340223ee376c8680586f38b986a9505d3c5858",
+    "sha256": "13c271737abc43bfe5071da69b526997185dfed8829db1e1a05643d35f6010fe"
+  },
+  "source_digest": "13c271737abc43bfe5071da69b526997185dfed8829db1e1a05643d35f6010fe",
+  "sources": {
+    "README.md": {
+      "sha256": "13c271737abc43bfe5071da69b526997185dfed8829db1e1a05643d35f6010fe"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Combinatorics.SimpleGraph.Acyclic\nimport Mathlib.Combinatorics.SimpleGraph.Metric\nimport Mathlib.Data.Nat.Prime.Defs\nimport Mathlib.Data.Set.Card\n\ndef mcKoneLevel {n : ℕ} (G : SimpleGraph (Fin n)) (r : Fin n) (i : ℕ) :\n    Set (Fin n) := {v | G.dist r v = i}\n\ndef mcKoneEqual {n : ℕ} (G : SimpleGraph (Fin n)) (r : Fin n) : Prop :=\n  ∀ i j : ℕ, 0 < i → 0 < j →\n    (mcKoneLevel G r i).Nonempty → (mcKoneLevel G r j).Nonempty →\n    (mcKoneLevel G r i).ncard = (mcKoneLevel G r j).ncard\n\ndef mcKoneClasses (n : ℕ) : Set (Set (SimpleGraph (Fin n) × Fin n)) :=\n  {s | ∃ (G : SimpleGraph (Fin n)) (r : Fin n), G.IsTree ∧ mcKoneEqual G r ∧\n    s = {x | ∃ e : G ≃g x.1, e r = x.2}}\n\nnoncomputable def mcKoneCount (n : ℕ) : ℕ := (mcKoneClasses n).ncard\n\ndef mcKoneData : List ℕ :=\n  [1,1,2,2,4,2,9,2,15,14,25,2,142,2,81,388,621,2,1924,2,9827,7005,1082,\n   2,130832,116410,4199,138842,1060297,2,6948453,2,11681711,2930199,\n   65835,174457247,367905261,2,262636,63984770,6498849836,2,32719442737,2,17664340990]\n\ndef wishpool_target_prop : Prop :=\n  ∀ i : Fin mcKoneData.length, mcKoneCount (i.val + 1) = mcKoneData.get i\n",
+    "state": "preparing",
+    "target_digest": "ae72688082bd6a77920abcddb46e77d2460291802fac99fd8e8ec146d46a4d06"
+  },
+  "target_id": "proposition"
+}
