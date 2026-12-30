@@ -9,5 +9,33 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261230-184926-2382-McKoneEqualLevelTreeCounts",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "ae72688082bd6a77920abcddb46e77d2460291802fac99fd8e8ec146d46a4d06",
+      "source": {
+        "revision": "bf340223ee376c8680586f38b986a9505d3c5858",
+        "path": "README.md",
+        "sha256": "13c271737abc43bfe5071da69b526997185dfed8829db1e1a05643d35f6010fe",
+        "authors": [
+          "Robert P. P. McKone"
+        ],
+        "locator": "Robert P. P. McKone, OEIS A393518, revision twenty nine, lines two through six, initial data, name and meaning of level size.",
+        "prior_credit": "Robert P. P. McKone contributed the initial counts and extended the data in revision seventeen. He also provided lists of trees through nineteen vertices."
+      },
+      "reading": {
+        "en": {
+          "statement": "For $n\\ge1$, let $a(n)$ count rooted trees on $n$ vertices up to isomorphism preserving the root. Count a tree only if all its nonempty levels at positive distances from the root have equal size. The size of level $i$ counts every vertex at distance $i$, including leaves.\n\nIn order from $n=1$ to $n=45$, the values of $a(n)$ are\n\n$1, 1, 2, 2, 4, 2, 9, 2, 15$  \n$14, 25, 2, 142, 2, 81, 388$  \n$621, 2, 1924, 2, 9827, 7005$  \n$1082, 2, 130832, 116410, 4199$  \n$138842, 1060297, 2, 6948453$  \n$2, 11681711, 2930199$  \n$65835, 174457247, 367905261$  \n$2, 262636, 63984770$  \n$6498849836, 2$  \n$32719442737, 2, 17664340990$",
+          "title": "Initial counts of rooted trees with equally large nonroot levels",
+          "value": "The table specifies exact numbers of shapes at forty five sizes and includes the single vertex case."
+        },
+        "zh": {
+          "statement": "对 $n\\ge1$，用 $a(n)$ 表示满足下列条件的有根树数目。树有 $n$ 个顶点，按保持根的同构计数。顶点到根的距离为 $i$ 时，它属于第 $i$ 层。所有非空的正距离层都必须有相同的顶点数，叶子也要计入。\n\n从 $n=1$ 到 $n=45$，$a(n)$ 的值依次为\n\n$1, 1, 2, 2, 4, 2, 9, 2, 15$  \n$14, 25, 2, 142, 2, 81, 388$  \n$621, 2, 1924, 2, 9827, 7005$  \n$1082, 2, 130832, 116410, 4199$  \n$138842, 1060297, 2, 6948453$  \n$2, 11681711, 2930199$  \n$65835, 174457247, 367905261$  \n$2, 262636, 63984770$  \n$6498849836, 2$  \n$32719442737, 2, 17664340990$",
+          "title": "除根层外各层等大的有根树的初始计数",
+          "value": "表中给出四十五种顶点数对应的树形总数，也包括只有一个顶点的情形。"
+        }
+      }
+    }
+  }
 }
